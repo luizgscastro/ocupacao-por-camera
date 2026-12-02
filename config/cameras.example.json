@@ -1,0 +1,11 @@
+{
+  "_leia": "Copie para config/cameras.json e preencha. 'url' usa {login} e {senha}, preenchidos a partir do .env com o prefixo de 'credencial' (CAM -> CAM_LOGIN/CAM_SENHA). O exemplo e de DVR estilo Hikvision: canal 1 stream principal = 101, sub-stream = 102. Enderecos 192.0.2.x sao de documentacao (RFC 5737).",
+  "cameras": [
+    {"id": "cam01", "area": "Montagem 1", "grupo": "ocupacao", "ativo": true, "credencial": "CAM",
+     "url": "rtsp://{login}:{senha}@192.0.2.10:554/Streaming/Channels/101"},
+    {"id": "cam02", "area": "Corredor", "grupo": "ocupacao", "ativo": true, "credencial": "CAM",
+     "url": "rtsp://{login}:{senha}@192.0.2.10:554/Streaming/Channels/201"},
+    {"id": "cam03", "area": "Solda", "grupo": "ocupacao", "ativo": false, "credencial": "CAM_DVR2",
+     "url": "rtsp://{login}:{senha}@192.0.2.20:554/Streaming/Channels/101"}
+  ]
+}

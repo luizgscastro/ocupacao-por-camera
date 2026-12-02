@@ -1,0 +1,27 @@
+# segredos
+.env
+# dados: imagem e video de pessoa sao dado pessoal — nunca versionar
+dados/**
+!dados/README.md
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.npz
+# pesos de modelo (baixar com scripts/baixar_modelos.py)
+modelos/*
+!modelos/README.md
+*.weights
+*.onnx
+# cadastro e zonas reais ficam locais; exemplos sao versionados
+config/cameras.json
+config/criterio-atividade.json
+config/rois/referencia/
+config/rois/editor-zonas.html
+config/rois/zonas-2*.json
+# python
+.venv/
+__pycache__/
+.pytest_cache/

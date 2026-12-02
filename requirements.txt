@@ -1,0 +1,6 @@
+# Versoes exatas: modelo treinado com uma versao e servido com outra pode mudar o resultado sem aviso.
+# Testado com Python 3.14 em Windows 11, sem GPU.
+numpy==2.5.1
+opencv-python==4.13.0.92
+scikit-learn==1.9.0
+pytest==9.1.1

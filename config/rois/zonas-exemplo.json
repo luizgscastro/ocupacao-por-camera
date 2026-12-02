@@ -1,0 +1,12 @@
+{
+  "versao": 1,
+  "vigencia_inicio": "2026-01-01",
+  "observacao": "Exemplo de formato. Coordenadas normalizadas 0-1 sobre o quadro de referencia. O coletor usa o zonas-AAAA-MM-DD.json mais recente e ignora este arquivo.",
+  "cameras": [
+    {"id": "cam01", "area": "Montagem 1", "zonas": [
+      {"tipo": "posto", "nome": "bancada 1", "pontos": [[0.10, 0.55], [0.45, 0.55], [0.45, 0.95], [0.10, 0.95]]},
+      {"tipo": "zona_morta", "nome": "passagem", "pontos": [[0.50, 0.40], [0.62, 0.40], [0.70, 1.00], [0.48, 1.00]]},
+      {"tipo": "isolamento", "nome": "area de icamento", "pontos": [[0.70, 0.50], [0.95, 0.50], [0.95, 0.90], [0.70, 0.90]]}
+    ]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_leia": "Copie para config/criterio-atividade.json e preencha ANTES de rotular a primeira imagem. Depois de ver qualquer resultado, nao se mexe mais aqui para o mesmo teste.",
+  "classes": ["trabalhando", "parado", "circulando"],
+  "classes_produtivas": ["trabalhando"],
+  "limiares": {"trabalhando": 0.80, "parado": 0.70, "circulando": 0.70},
+  "min_treino": 30,
+  "min_holdout": 50,
+  "folga_baseline": 10.0
+}
